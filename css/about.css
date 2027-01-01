@@ -28,7 +28,7 @@ body {
 
 .png img {
     width: 410px;
-    max-width: 100%;
+    max-width: 768px;
     height: auto;
     object-fit: contain;
     margin-top: 60px;
@@ -453,7 +453,7 @@ footer .sosial a{
     .png img {
         display: block;
         width: 100%;
-        max-width: 100%;
+        max-width: 768px;
         height: auto;
         margin: 0 auto;
     }
